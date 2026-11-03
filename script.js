@@ -18,11 +18,10 @@ function initTyping() {
     if (!el) return;
 
     const titles = [
-        'Full Stack Engineer',
-        'AI & ML Engineer',
-        'MSc AI @ University of Bologna',
-        'Python · Django · React',
-        'Open Source Contributor'
+      "MSc AI @ University of Bologna",
+      "Full Stack Engineer",
+      "Python · Django · React",
+      "Open Source Contributor",
     ];
 
     let titleIndex = 0;
